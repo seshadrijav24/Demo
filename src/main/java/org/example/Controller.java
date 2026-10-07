@@ -1,5 +1,5 @@
 package org.example;
 
 @Rest
-public class Controller {
+public class Controller  {
 }
